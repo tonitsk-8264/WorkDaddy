@@ -1044,6 +1044,8 @@ function createSidebarGroups(options) {
       '.wbs-sg-create-label{display:block;margin-bottom:5px;font-size:11px;color:var(--wb-color-text-secondary)}',
       '.wbs-sg-create{display:flex;align-items:center;gap:6px}',
       '.wbs-sg-new{flex:1 1 auto;min-width:0;padding:6px 8px;border:1px solid var(--wb-border-subtle,#ddd);border-radius:8px;background:transparent;color:inherit;font:inherit;font-size:12px}',
+      // 隐藏 WorkBuddy 开发模式自带的性能监控面板(App CPU/FPS等)，不影响 CDP 功能
+      '.workbuddy-performance-monitor{display:none!important}',
     ].join('');
     (doc.head || doc.documentElement).appendChild(styleEl);
   }
